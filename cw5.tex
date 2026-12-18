@@ -1,0 +1,210 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[polish]{babel}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref} 
+\usepackage{booktabs}
+\usepackage{csvsimple}
+\usepackage[table]{xcolor}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{amsmath}
+\usepackage{geometry}
+\usepackage{pdfpages}
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\usepackage{float}
+\usepackage{adjustbox}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{ctable}
+\usepackage{verbatim}
+\begin{document}
+
+\begin{titlepage}
+\newgeometry{left=1.6in, right=2in}
+\vspace*{1.5cm}
+
+\noindent  \textcolor{gray}{\large Piotr Marszałek, Artemius Szulc} \\
+\vspace{1cm}
+
+\noindent \textbf{\Large Część laboratoryjna Biofizyki - Ćwiczenie 8} \\
+\vspace{0.5cm}
+
+\noindent {\large Badanie własności układów optycznych\textbf{} } \\
+
+
+\today \\
+
+\vspace{0.4cm}
+\noindent Politechnika Gdańska \\
+Wydział Elektroniki, Telekomunikacji i Informatyki \\
+Katedra Inżynierii Biomedycznej \\
+
+\begin{figure}[b]
+    \includegraphics[width=0.44\textwidth]{logol.jpg}
+\end{figure}
+\end{titlepage}
+
+
+
+
+\section*{Aparatura użyta do wykonania zadania}
+    \begin{itemize}
+        \item papier milimetrowy
+        \item laboratoryjne źródło światła
+        \item laboratoryjny zasilacz sterowany prądowo oraz napięciowo
+        \item płytki z 1,2,3 oraz 5 szczelinami kolejno
+        \item trzy soczewki płasko-wypukłe, z czego dwie złączone w jedną wypukłą
+        \item pisak koloru zielonego
+        \item jedna soczewka wklęsła
+        \item dwie linijki - jedna 15, druga 20cm
+    \end{itemize}
+    
+\section*{Sprawozdanie właściwe}
+
+\section{Cele doświadczenia}
+    \begin{itemize}
+        \item badawcze oraz teoretyczne odszukanie ogniskowych oraz skorelowanie otrzymanych wyników z parametrami odpowiednich soczewek.
+        \item porównanie wpływu geometrii soczewki na zakrzywienie światła.
+        \item Praktyczny i teoretyczny pomiar aberracji sferycznej przez różnicę ogniskowych.
+    \end{itemize}
+
+    \begin{comment}
+\section{Krótki punktowy opis przebiegu ćwiczenia}
+    \begin{enumerate}[label=(\alph*)]
+        \item 
+    \end{enumerate}
+    \end{comment}
+\section{Dane oraz wzory}
+    \subsection{dane}\noindent
+        Wszystkie badane soczewki mają prostokątne podstawy o długościach boków $a=6cm, b=1.5cm$.
+
+        wysokość jest miarą długości od apexu krzywizny soczewki do jej początku.
+
+        Soczewki 2 i 3 były połączone.
+
+        Oznaczenia $f_5$ oraz $f_3$ opisują ogniskowe znalezione dla odpowiednio 5 i 3 szczelin światła
+        \begin{figure}
+        \centering
+            Pomiary soczewek dla punktów 1 i 2
+        \begin{enumerate}
+                    \hrule
+            \item \begin{itemize}
+                \item Soczewka nr 1 (półpłaska)
+                \item wysokość: 3cm
+                \item $f_5:8cm$
+                \item $f_3:9cm$
+                    \end{itemize}
+                    \hrule
+            \item \begin{itemize}
+                \item Soczewka nr 2
+                \item wysokość: 1.3cm
+                \item $f_5:10.5cm$
+                \item $f_3:11.5cm$
+                    \end{itemize}
+                    \hrule
+            \item \begin{itemize}
+                \item Soczewka nr 3
+                \item wysokość: 1.2cm
+                \item $f_5:11cm$
+                \item $f_3:12cm$
+                    \end{itemize}
+                    \hrule
+            \item \begin{itemize}
+                \item Soczewka nr 4 (złożenie socz. 2 i 3)
+                \item wysokość: 2.5cm
+                \item $f_5:5.5cm$
+                \item $f_3:6cm$
+                    \end{itemize}
+                    \hrule
+            \item \begin{itemize}
+                \item Soczewka nr 5 (wklęsła)
+                \item wysokość: 0.5cm
+                \item $f_5:3cm$
+                \item $f_3:3cm$
+                    \end{itemize}
+                    \hrule
+        \end{enumerate}
+    
+        \end{figure}
+    \subsection{wzory}
+
+    \setlength{\parindent}{0pt}
+$\frac{1}{f}=\frac{1}{f_0}-\frac{(n-n')^2}{nn'}\cdot \frac{d}{R_1\cdot R_2}$\\
+
+Wzór soczewki grubej, oraz jego przekształcenie, pokazujące promienie krzywizny:\\
+
+$R_1R_2=\frac{(n-n')^2}{nn'}\cdot \frac{d}{(\frac{1}{f_0}-\frac{1}{f})}$\\[2\baselineskip]
+
+$\Delta f_s=F_S-F_O$
+
+Wzór na aberrację sferyczną.\\
+
+$\delta R = \delta f \cdot (\frac{n}{n'}-1)$
+
+Wzór na niepewność obliczenia promienia krzywizny soczewki płasko-wypukłej, gdzie: 
+\setlength{\parindent}{5em}
+~
+
+$\delta f= \delta u+\delta v$
+
+ $\delta u$: niepewność odczytania położenia ogniska ze skali;
+ 
+ $\delta v$: niepewność wyznaczenia grubości soczewki linijką.\\
+ 
+\setlength{\parindent}{0em}
+$\delta \Delta f_s=\delta F_S+ \delta F_O$
+
+Wzór na niepewność aberracji sferycznej, gdzie:
+
+\setlength{\parindent}{5em}
+$\delta F_S$ i $\delta F_O$: dokładności odczytania położeń ognisk na papierze milimetrowym
+
+\subsection{stałe obliczeniowe i własności}
+    \setlength{\parindent}{0pt}
+    $n=1.491$
+
+    $n'=1$
+
+    \newcolumntype{?}{!{\vrule width 0.25em}}
+    \begin{table}[!h]
+        \centering
+        \begin{tabular}{?c?c?} \specialrule{.25em}{0em}{0em}
+            Soczewki skupiające & Soczewki rozpraszające  \\ \specialrule{.35em}{0em}{0em}
+            Dwuwypukła$R_1>0, R_2<0$&Dwuwklęsła, $R_1<0, R_2>0$ \\ \hline
+            Płasko-wypukła,$R_1=\infty,R_2<0$&Płasko-wklęsła,$R_1=\infty,R_2>0$ \\ \hline
+            Wklęsło-wypukła,$R_1,R_2>0, R_1<R_2$&Wypukło-,$R_1,R_2<0, R_1>R_2$wklęsła \\ 
+            \specialrule{.25em}{0em}{0em}
+        \end{tabular}
+        \caption{Własności soczewek}
+        \label{tab:Własności}
+    \end{table}
+\section{Pomiary: 1, 2, oraz 3}
+
+    \subsection{WYZNACZANIE PROMIENIA KRZYWIZNY SOCZEWKI SKUPIAJĄCEJ W POWIETRZU}\setlength{\parindent}{4em}
+
+    ~
+        
+    \subsection{WYZNACZANIE PROMIENIA KRZYWIZNY SOCZEWKI ROZPRASZAJĄCEJ W POWIETRZU}\setlength{\parindent}{4em}
+
+    ~
+
+    \subsection{POMIAR ABERRACJI SFERYCZNEJ}\setlength{\parindent}{4em}
+
+    ~
+    
+    $6.8-7.5=-0.7[cm]$
+
+\section*{Wnioski z pracy}
+    \begin{itemize}
+        \item tutaj  
+        \item daj
+        \item wnioski
+    \end{itemize}
+
+    Praca została wykonana bez pomocy sztucznej inteligencji
+\end{document}
+ 
